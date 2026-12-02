@@ -1,4 +1,11 @@
-## TPM_OSD (`com.tpm.osd`) Release Notes (v2.1.1)
+## TPM_OSD (`com.tpm.osd`) Release Notes (v2.1.2)
+
+**v2.1.2 (`versionCode 212`)**
+* **[OSD Readability] 1.5x Enlarged Bold Typography:** Increased overlay text size from `13sp` to `20sp` bold (`Typeface.DEFAULT_BOLD`) with expanded padding (`28, 16, 28, 16`) for clear visibility on large POS displays.
+* **[Visual Contrast] Darker Overlay Backdrop:** Darkened the translucent black background (`alpha` from `150` to `190`) so yellow status text remains legible over bright or white app screens (e.g., Chrome).
+* **[Dynamic Configuration] Runtime Font-Size Broadcast Extra:** Added optional `--ef size <sp>` support to the `com.tpm.osd.UPDATE` broadcast, enabling live font scaling via ADB without rebuilding the APK.
+* **[Status Text]** Updated default standby watermark text to `TPM OSD v2.1.2 Ready`.
+
 **v2.1.1 (`versionCode 211`)**
 * **[Branding] Updated Dedicated TPM_OSD Icon:** Replaced launcher iconography with the dedicated `TPM_APM` / `TPM_OSD` visual theme.
 * **[Build Pipeline] Automated 1:1 Center-Crop:** Added automatic square center-cropping in the Colab build workflow prior to generating `mipmap-mdpi` through `mipmap-xxxhdpi` assets to prevent icon stretching from wide source images.
@@ -17,6 +24,12 @@
 * **[Biometric Testing]** Integrated `BiometricTestActivity` (`androidx.biometric:biometric`) to support Android `BiometricPrompt` functional stress testing.
 
 ---
+
+**v2.1.2（`versionCode 212`）**
+* **[字體顯示] 放大 1.5 倍並改為粗體：** 浮水印字體由 `13sp` 放大至 `20sp` 粗體（`Typeface.DEFAULT_BOLD`），同步加大邊距（`28, 16, 28, 16`），提升大尺寸 POS 螢幕辨識度。
+* **[畫面對比] 加深半透明底色：** 將黑底透明度由 `alpha=150` 提高至 `alpha=190`，確保在純白畫面（如 Chrome）上黃字依然清晰。
+* **[動態調整] 支援 Broadcast 即時改字體大小：** 於 `com.tpm.osd.UPDATE` 廣播新增可選參數 `--ef size <數值>`，可直接透過 ADB 動態調整字體而不需重新編譯。
+* **[狀態文字]** 預設待機浮水印更新為 `TPM OSD v2.1.2 Ready`。
 
 **v2.1.1（`versionCode 211`）**
 * **[圖示更新] 套用新版 TPM_OSD 專屬圖示：** 換上專用風格的 `TPM_APM` / `TPM_OSD` 應用程式 Icon。
